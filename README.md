@@ -1,9 +1,9 @@
 # WargaHub P04 - UX, RecyclerView, Fragment, dan Navigasi
 
 ## Identitas Mahasiswa
-- **Nama**: [Isi Nama Lengkap Anda]
-- **NIM**: [Isi NIM Anda]
-- **Kelas**: [Isi Kelas Anda]
+- **Nama**: Muhammad Satrio Abdillah
+- **NIM**: 240104040056
+- **Kelas**: TI24B
 - **Mata Kuliah**: Praktikum Pemrograman Mobile (PTI23043 - 1 SKS)
 - **Dosen Pengampu**: Muhayat, M.IT
 - **Program Studi**: Teknologi Informasi, UIN Antasari Banjarmasin
